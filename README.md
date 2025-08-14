@@ -1,1 +1,1 @@
-# Hack-Terraform
+This is the Terrform code to create Infrastructure which specifically installs K8s - kubeadm without taint - master and worker nodes on the same machine.
